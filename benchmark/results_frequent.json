@@ -1,0 +1,62 @@
+{
+  "params": {
+    "receivers": 20,
+    "messages": 50,
+    "interval": 0.2,
+    "output": "results_frequent.json"
+  },
+  "results": [
+    {
+      "mode": "WebSocket",
+      "count": 1000,
+      "mean_ms": 5.4,
+      "median_ms": 5.25,
+      "p95_ms": 6.77,
+      "max_ms": 9.3,
+      "requests": 50,
+      "frames_to_receivers": 1000,
+      "bytes_to_receivers": 265800,
+      "empty_responses": 0,
+      "duration_s": 20.08
+    },
+    {
+      "mode": "HTTP-опрос 500 мс",
+      "count": 1000,
+      "mean_ms": 272.87,
+      "median_ms": 269.15,
+      "p95_ms": 510.76,
+      "max_ms": 546.09,
+      "requests": 492,
+      "frames_to_receivers": 442,
+      "bytes_to_receivers": 422904,
+      "empty_responses": 20,
+      "duration_s": 11.36
+    },
+    {
+      "mode": "HTTP-опрос 1000 мс",
+      "count": 1000,
+      "mean_ms": 521.12,
+      "median_ms": 517.75,
+      "p95_ms": 974.24,
+      "max_ms": 1051.79,
+      "requests": 310,
+      "frames_to_receivers": 260,
+      "bytes_to_receivers": 338980,
+      "empty_responses": 20,
+      "duration_s": 12.3
+    },
+    {
+      "mode": "HTTP-опрос 2000 мс",
+      "count": 1000,
+      "mean_ms": 1032.38,
+      "median_ms": 1039.05,
+      "p95_ms": 1944.23,
+      "max_ms": 2030.53,
+      "requests": 210,
+      "frames_to_receivers": 160,
+      "bytes_to_receivers": 292720,
+      "empty_responses": 20,
+      "duration_s": 14.25
+    }
+  ]
+}

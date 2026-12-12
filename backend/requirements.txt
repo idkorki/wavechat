@@ -1,0 +1,8 @@
+fastapi>=0.168
+uvicorn[standard]>=0.54
+sqlalchemy[asyncio]>=2.1
+asyncpg>=0.32
+alembic>=1.20
+pydantic-settings>=2.16
+python-jose[cryptography]>=3.5
+bcrypt>=5.1
